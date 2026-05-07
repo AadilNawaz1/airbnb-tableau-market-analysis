@@ -93,6 +93,6 @@ airbnb-tableau-market-analysis
 ## Author
 
 **Aadil Nawaz**  
-MSc Advanced Computer Science 
+MSc Advanced Computer Science | 
 Aspiring Data Analyst  
 Data Analytics | SQL | Tableau | PowerBI | Python | Excel
